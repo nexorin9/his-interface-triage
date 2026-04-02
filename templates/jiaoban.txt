@@ -1,0 +1,11 @@
+【交办通知】
+接口：{{interface_name}}
+错误码：{{error_code}}
+责任科室：{{responsible_party}}
+紧急度：{{urgency_level}}（{{impact_level}}影响）
+发生时间：{{timestamp}}
+
+故障现象：
+{{message}}
+
+请{{responsible_party}}及时排查处理，处理结果请及时反馈。

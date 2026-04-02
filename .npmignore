@@ -1,0 +1,33 @@
+# Source files (only publish dist/)
+src/
+
+# Development files
+*.ts
+*.map
+.tsconfig.json
+
+# Test files
+*.test.ts
+jest.config.*
+coverage/
+
+# Environment and config
+.env
+.env.*
+.env.example
+
+# Documentation source
+*.md
+!README.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Round metadata
+score.json
+*.log

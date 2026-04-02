@@ -1,0 +1,6 @@
+【{{urgency_level}}|{{responsible_party}}】{{interface_name}} - {{error_code}}
+错误信息：{{message}}
+HTTP状态码：{{http_status}}
+时间：{{timestamp}}
+影响面：{{impact_level}}
+建议：请{{responsible_party}}排查处理

@@ -1,0 +1,1 @@
+[{{urgency_level}}]{{interface_name}} {{error_code}} - {{responsible_party}}

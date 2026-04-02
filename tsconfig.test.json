@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "types": ["node", "jest"],
+    "moduleResolution": "bundler",
+    "ignoreDeprecations": "6.0",
+    "isolatedModules": true
+  },
+  "include": ["tests/**/*", "src/lib/**/*"]
+}

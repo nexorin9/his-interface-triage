@@ -1,0 +1,6 @@
+【{{urgency_level}}级告警】{{interface_name}}接口故障
+时间：{{timestamp}}
+来源：{{source_system}}
+影响：{{impact_level}}（{{responsible_party}}）
+现象：{{message}}
+处理状态：待处理

@@ -1,0 +1,24 @@
+═══════════════════════════════════════════
+HIS接口告警工单
+═══════════════════════════════════════════
+【基本信息】
+  错误码：{{error_code}}
+  接口名称：{{interface_name}}
+  来源系统：{{source_system}}
+  HTTP状态：{{http_status}}
+  时间戳：{{timestamp}}
+
+【分类结果】
+  紧急度：{{urgency_level}}
+  影响面：{{impact_level}}
+  责任方：{{responsible_party}}
+
+【错误详情】
+  {{message}}
+
+【处理建议】
+  {{reasoning}}
+
+【工单描述】
+  {{workorder_description}}
+═══════════════════════════════════════════

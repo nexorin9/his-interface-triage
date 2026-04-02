@@ -1,0 +1,52 @@
+{
+  "name": "his-interface-triage",
+  "version": "1.0.0",
+  "description": "输入 HIS 接口错误日志（CSV），LLM 按「业务影响面 × 责任方 × 紧急度」三维自动分类，生成可直接粘贴进工单的自然语言描述，输出结构化分诊报告。支持 CLI 和 HTML 双模式输出。",
+  "main": "dist/index.js",
+  "bin": {
+    "triage": "dist/cli.js"
+  },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "dev": "tsx src/cli.ts",
+    "api": "tsx src/api.ts",
+    "api:dev": "tsx src/api.ts",
+    "build": "tsc",
+    "test": "jest",
+    "lint": "echo \"No linter configured\""
+  },
+  "keywords": [
+    "his",
+    "interface",
+    "triage",
+    "error-classification",
+    "hospital",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.14.0",
+    "commander": "^14.0.3",
+    "csv-stringify": "^6.7.0",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "papaparse": "^5.5.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^25.5.0",
+    "@types/papaparse": "^5.5.2",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
